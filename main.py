@@ -1,4 +1,4 @@
-"""Alarm clock text entry, v1: the historian resignation.
+"""Alarm clock text entry, v2: mother on speaker escalation.
 
 Writes one line (under 140 characters) to entry.txt inside
 $MAKEFUN_OUTPUT_DIR (default /output) and prints it. Five finalist
@@ -9,7 +9,7 @@ the champion is the last revision.
 
 import os
 
-ENTRY = "Five. I am no longer an alarm, I am a historian documenting the exact minute your day went wrong."
+ENTRY = "Hit snooze again and I call your mother on speaker. She has been waiting years for this exact assignment."
 
 
 def main():
