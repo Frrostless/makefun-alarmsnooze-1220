@@ -1,4 +1,4 @@
-"""Alarm clock text entry, v2: mother on speaker escalation.
+"""Alarm clock text entry, v3: telling old you.
 
 Writes one line (under 140 characters) to entry.txt inside
 $MAKEFUN_OUTPUT_DIR (default /output) and prints it. Five finalist
@@ -9,7 +9,7 @@ the champion is the last revision.
 
 import os
 
-ENTRY = "Hit snooze again and I call your mother on speaker. She has been waiting years for this exact assignment."
+ENTRY = "Last night you set me for 6:00 and whispered \"new me.\" New you has snoozed five times. I'm telling old you."
 
 
 def main():
